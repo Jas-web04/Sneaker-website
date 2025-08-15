@@ -1,0 +1,102 @@
+ul li {
+    text-decoration: none;
+    list-style: none; 
+    display: inline;
+    padding: 20px;
+}
+ul li a{
+    text-decoration: none;
+}
+ul li a:hover{
+    color: black;
+    background-color: beige;
+}
+.pass{
+    display: flex;
+    text-decoration: none;
+    justify-content: space-around;
+    align-items: center;
+}
+.code{
+    height: 40px;
+    width: 40px;
+
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+} 
+.top{
+    height: 300px;
+    width: 300px;
+    border-radius: 30px;
+}
+button{
+    background-color: black;
+    color: white;
+}
+.div1 .p1{
+    padding: 10px;
+    
+}
+.div1{
+    
+    display: flex;
+    align-items: center;
+}
+.can{
+    padding-right: 10px;
+}
+.snow{
+    padding-left: 10px;
+}
+.bt2{
+    display: flex;
+    color: white;
+    background-color: orange;
+    align-items: center;
+}
+.spray{
+    height: 20px;
+    width: 20px;
+    padding-right: 10px;
+    padding-top: 5px;
+}
+.book{
+    border-radius: 30px;
+    height: 90px;
+    width: 90px;
+}
+.boot{
+    border-radius: 30px;
+    height: 90px;
+    width: 90px;
+}
+.shoot{
+    border-radius: 30px;
+    height: 90px;
+    width: 90px;
+}
+.loot{
+    border-radius: 30px;
+    height: 90px;
+    width: 90px;
+}
+
+/* media query */
+
+@media only screen and (max-width:850px){
+    ul li{
+        display: none;
+    }
+    header{
+        flex-direction: column-reverse;
+    }
+    .broke p{
+        width: 90%;
+    }
+
+}
+
